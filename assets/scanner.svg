@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 265">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#a6d1c7" stroke-width="1"/></pattern>
+    <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#07b983" stop-opacity="0"/><stop offset="1" stop-color="#07b983" stop-opacity=".28"/></linearGradient>
+  </defs>
+  <path fill="url(#grid)" d="M0 0h420v265H0z"/>
+  <path d="M82 76V48h33m190 0h33v28M82 189v28h33m190 0h33v-28" stroke="#176c58" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="107" y="80" width="212" height="118" rx="13" fill="#1d5646" opacity=".22"/>
+  <rect x="104" y="73" width="212" height="118" rx="12" fill="#f7f9f4" stroke="#163c34" stroke-width="3.4"/>
+  <rect x="110" y="79" width="200" height="106" rx="7" stroke="#4f6e66" fill="none"/>
+  <g fill="#20453b" text-anchor="middle" font-family="'Nirmala UI','Noto Sans Bengali',sans-serif" font-weight="bold">
+    <text x="210" y="121" font-size="24">ঢাকা মেট্রো-গ</text>
+    <text x="210" y="164" font-size="32">১২-৩৪৫৬</text>
+  </g>
+  <g fill="#81928b"><circle cx="120" cy="90" r="3"/><circle cx="300" cy="90" r="3"/><circle cx="120" cy="174" r="3"/><circle cx="300" cy="174" r="3"/></g>
+  <path d="M88 90h244v46H88z" fill="url(#beam)"/>
+  <path d="M78 136h264" stroke="#0ba978" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="319" cy="191" r="22" fill="#17825e" stroke="#f7fff9" stroke-width="3"/>
+  <path d="m310 191 6 6 11-13" stroke="white" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
